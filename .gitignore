@@ -10,3 +10,5 @@ venv/
 # Editores
 .vscode/
 .idea/
+.vercel
+.env*
